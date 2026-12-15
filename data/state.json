@@ -1,5 +1,5 @@
 {
-  "last_success_at": "2026-12-07T19:39:45.584386Z",
+  "last_success_at": "2026-12-15T01:50:25.928468Z",
   "pending": {},
   "seen": {
     "doi:10.1002/psp.70325": {
@@ -271,6 +271,16 @@
       "doi": "10.1007/s11205-026-03975-w",
       "sent_at": "2026-11-23T18:13:42.169966Z",
       "title": "Do Alternative Indicators of Overeducation Converge? Evidence from Job Analysis, Realized Matches, and Self-Assessment"
+    },
+    "doi:10.1007/s11205-026-03982-x": {
+      "doi": "10.1007/s11205-026-03982-x",
+      "sent_at": "2026-12-15T01:50:25.928468Z",
+      "title": "The COVID-19 Pandemic and the Mental Health of Asians in the United States"
+    },
+    "doi:10.1007/s11205-026-03984-9": {
+      "doi": "10.1007/s11205-026-03984-9",
+      "sent_at": "2026-12-15T01:50:25.928468Z",
+      "title": "Losses Loom Larger Than Gains: Asymmetric and Stratified Consequences of Changes in Perceived Fairness for Young Adults’ Subjective Well-Being"
     },
     "doi:10.1016/j.econedurev.2026.102852": {
       "doi": "10.1016/j.econedurev.2026.102852",
@@ -667,6 +677,16 @@
       "sent_at": "2026-12-07T19:39:45.584386Z",
       "title": "Feel good things: everyday products, health and wellbeing - the example of ‘dupe’"
     },
+    "doi:10.1016/j.socscimed.2026.120151": {
+      "doi": "10.1016/j.socscimed.2026.120151",
+      "sent_at": "2026-12-15T01:50:25.928468Z",
+      "title": "Healthy city pilot policy and health inequality among older adults: A concentration index decomposition using CHARLS"
+    },
+    "doi:10.1016/j.socscimed.2026.120157": {
+      "doi": "10.1016/j.socscimed.2026.120157",
+      "sent_at": "2026-12-15T01:50:25.928468Z",
+      "title": "“The Industry Died… the towns went right down. Even now, from then.”: The Half-Life of Deindustrialisation and Health Inequalities"
+    },
     "doi:10.1016/j.ssresearch.2026.103419": {
       "doi": "10.1016/j.ssresearch.2026.103419",
       "sent_at": "2026-08-24T07:29:45.448037Z",
@@ -696,6 +716,11 @@
       "doi": "10.1016/j.ssresearch.2026.103471",
       "sent_at": "2026-11-09T16:24:27.710117Z",
       "title": "Democratization in our times: political differences in gains in life satisfaction, 2006-2022"
+    },
+    "doi:10.1016/j.ssresearch.2026.103492": {
+      "doi": "10.1016/j.ssresearch.2026.103492",
+      "sent_at": "2026-12-15T01:50:25.928468Z",
+      "title": "Does paying One's way matter? household financial contribution, parental co-residence, and life satisfaction among young adults in South Korea"
     },
     "doi:10.1016/j.worlddev.2026.107570": {
       "doi": "10.1016/j.worlddev.2026.107570",
@@ -1062,6 +1087,11 @@
       "sent_at": "2026-11-02T15:58:29.283574Z",
       "title": "Emotional Rollercoaster: How Immigration Policy and Agency Shape Mental Health among Undocumented College Students"
     },
+    "doi:10.1177/00221465261509311": {
+      "doi": "10.1177/00221465261509311",
+      "sent_at": "2026-12-15T01:50:25.928468Z",
+      "title": "Invisible Costs: Financial Inequalities and Premedical Student Approaches to Paid Employment"
+    },
     "doi:10.1177/00380261261468136": {
       "doi": "10.1177/00380261261468136",
       "sent_at": "2026-08-03T10:07:00.548608Z",
@@ -1086,6 +1116,11 @@
       "doi": "10.1177/00380385261491245",
       "sent_at": "2026-11-23T18:13:42.169966Z",
       "title": "Negotiating post-military identities: Identity verification and wellbeing across the military to civilian transition"
+    },
+    "doi:10.1177/00380385261497647": {
+      "doi": "10.1177/00380385261497647",
+      "sent_at": "2026-12-15T01:50:25.928468Z",
+      "title": "Political ideologies and beliefs about paid work’s impact on mental and physical health"
     },
     "doi:10.1177/0044118x261489290": {
       "doi": "10.1177/0044118x261489290",
@@ -1166,6 +1201,11 @@
       "doi": "10.1177/14687941261466610",
       "sent_at": "2026-07-25T09:14:25.091474Z",
       "title": "Dialogic inquiry interviews: presenting a novel method for exploring young people's conceptualisations of well-being"
+    },
+    "doi:10.1177/21568693261507682": {
+      "doi": "10.1177/21568693261507682",
+      "sent_at": "2026-12-15T01:50:25.928468Z",
+      "title": "Optimism for Optimal Health: A Coping Resource for Psychological Distress Among Black Americans"
     },
     "doi:10.1215/00703370-12908899": {
       "doi": "10.1215/00703370-12908899",
@@ -1257,10 +1297,20 @@
       "sent_at": "2026-08-02T08:18:27.714006Z",
       "title": "财政压力层级、企业社保缴费博弈与就业质量——基于前景理论和动态博弈的深度透视"
     },
+    "source:22eee3658767a3a1bb572c44": {
+      "doi": "",
+      "sent_at": "2026-12-15T01:50:25.928468Z",
+      "title": "企业数智化与健康人力资本"
+    },
     "source:25fc63ec470b74873357ac64": {
       "doi": "",
       "sent_at": "2026-08-10T08:05:26.260686Z",
       "title": "城乡居民医保整合对农村流动人口参保行为的影响研究"
+    },
+    "source:2b21f33cf164ff0034fbb13e": {
+      "doi": "",
+      "sent_at": "2026-12-15T01:50:25.928468Z",
+      "title": "家庭成员健康状况对老年家庭金融资产配置的影响"
     },
     "source:3643af178c9095a7c4550bed": {
       "doi": "",
@@ -1427,6 +1477,11 @@
       "sent_at": "2026-08-17T07:17:20.108067Z",
       "title": "“松弛”：当代中国青年柔性优绩主义"
     },
+    "source:b80ab7fa887182760b6968c3": {
+      "doi": "",
+      "sent_at": "2026-12-15T01:50:25.928468Z",
+      "title": "当下与未来：影响生育意愿的近期与远期社会心态分析"
+    },
     "source:bd47c47c01a628aa9f80be58": {
       "doi": "",
       "sent_at": "2026-08-24T07:29:45.448037Z",
@@ -1492,6 +1547,11 @@
       "sent_at": "2026-09-14T12:51:05.242759Z",
       "title": "健康城市建设的效果评估——基于代际健康流动视角"
     },
+    "source:d2240e84ffcf92ee4e6f3383": {
+      "doi": "",
+      "sent_at": "2026-12-15T01:50:25.928468Z",
+      "title": "人工智能发展、产业结构升级与劳动力职业流动"
+    },
     "source:d71d4427dee88c93c4e3b798": {
       "doi": "",
       "sent_at": "2026-11-16T15:50:24.793352Z",
@@ -1501,6 +1561,11 @@
       "doi": "",
       "sent_at": "2026-11-23T18:13:42.169966Z",
       "title": "理想与现实：教育期望差异及及其对青少年心理健康的影响 其对青少年心理健康的影响"
+    },
+    "source:dbd02e9d5b306092c3af8061": {
+      "doi": "",
+      "sent_at": "2026-12-15T01:50:25.928468Z",
+      "title": "技术改善还是技术伤害？——劳动者与自动化技术共存的心理健康后果研究"
     },
     "source:e26ca2e7a324cb26b4fe5b52": {
       "doi": "",
@@ -1668,931 +1733,931 @@
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜American Economic Journal: Applied Economics": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜American Economic Journal: Economic Policy": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜American Economic Review": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜American Journal of Cultural Sociology": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜American Journal of Sociology": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜American Sociological Review": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Annual Review of Economics": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Annual Review of Sociology": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Asian Population Studies": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜British Journal of Sociology": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜British Journal of Sociology of Education": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜China Agricultural Economic Review": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜China Economic Review": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Chinese Sociological Review": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Comparative Migration Studies": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Current Sociology": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Demographic Research": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Demography": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Econometrica": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Economic Development and Cultural Change": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Economic Inquiry": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Economics & Human Biology": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Economics of Education Review": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Economy and Society": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Ethnic and Racial Studies": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Ethnography": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜European Journal of Population": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜European Societies": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜European Sociological Review": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Feminist Economics": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Gender & Society": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Health Sociology Review": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜IZA Journal of Labor Economics": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Industrial and Labor Relations Review": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜International Migration": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜International Migration Review": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜International Sociology": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Journal of Biosocial Science": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Journal of Comparative Economics": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Journal of Contemporary Ethnography": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Journal of Demographic Economics": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Journal of Development Economics": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Journal of Development Studies": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Journal of Econometrics": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Journal of Economic Behavior & Organization": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Journal of Economic Literature": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Journal of Economic Perspectives": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Journal of Ethnic and Migration Studies": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Journal of Family and Economic Issues": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Journal of Health Economics": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Journal of Health and Social Behavior": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Journal of Human Resources": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Journal of Immigrant & Refugee Studies": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Journal of International Economics": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Journal of Labor Economics": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Journal of Marriage and Family": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Journal of Political Economy": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Journal of Population Economics": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Journal of Refugee Studies": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Journal of Urban Economics": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Journal of the Economics of Ageing": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Labour Economics": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Mathematical Population Studies": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Migration Studies": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Oxford Bulletin of Economics and Statistics": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Population": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Population Research and Policy Review": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Population Studies": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Population and Development Review": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Population and Environment": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Population, Space and Place": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Qualitative Research": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Qualitative Sociology": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Quarterly Journal of Economics": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Rationality and Society": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Research in Social Stratification and Mobility": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Review of Economic Studies": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Review of Economics and Statistics": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Review of Income and Wealth": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Rural Sociology": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Social Forces": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Social Indicators Research": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Social Networks": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Social Problems": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Social Science & Medicine": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Social Science Quarterly": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Social Science Research": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Society and Mental Health": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Socio-Economic Review": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Sociologia Ruralis": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Sociological Forum": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Sociological Inquiry": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Sociological Methodology": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Sociological Methods & Research": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Sociological Science": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Sociology": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Sociology of Education": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Sociology of Health & Illness": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Studies in Family Planning": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Teaching Sociology": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜The Sociological Review": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Theory and Society": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Work and Occupations": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Work, Employment and Society": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜World Development": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜Youth & Society": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜中国社会科学": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "Crossref｜社会发展研究": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "NCPSSD·世界经济": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": "2026-11-09T16:24:27.710117Z",
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "NCPSSD·世界经济文汇": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": "2026-11-09T16:24:27.710117Z",
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "NCPSSD·中国人口科学": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": "2026-11-09T16:24:27.710117Z",
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "NCPSSD·中国农村经济": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": "2026-11-09T16:24:27.710117Z",
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "NCPSSD·中国工业经济": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": "2026-11-09T16:24:27.710117Z",
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "NCPSSD·中国社会科学": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": "2026-11-09T16:24:27.710117Z",
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "NCPSSD·中国经济问题": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": "2026-11-09T16:24:27.710117Z",
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "NCPSSD·中国青年研究": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": "2026-11-09T16:24:27.710117Z",
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "NCPSSD·产业经济研究": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": "2026-11-09T16:24:27.710117Z",
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "NCPSSD·人口与发展": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": "2026-11-09T16:24:27.710117Z",
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "NCPSSD·人口与经济": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": "2026-11-09T16:24:27.710117Z",
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "NCPSSD·人口学刊": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": "2026-11-09T16:24:27.710117Z",
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "NCPSSD·农业技术经济": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": "2026-11-09T16:24:27.710117Z",
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "NCPSSD·农业经济问题": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": "2026-11-09T16:24:27.710117Z",
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "NCPSSD·劳动经济研究": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": "2026-11-09T16:24:27.710117Z",
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "NCPSSD·南开经济研究": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": "2026-11-09T16:24:27.710117Z",
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "NCPSSD·南方经济": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": "2026-11-09T16:24:27.710117Z",
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "NCPSSD·国际经济评论": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": "2026-11-09T16:24:27.710117Z",
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "NCPSSD·国际金融研究": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": "2026-11-09T16:24:27.710117Z",
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "NCPSSD·妇女研究论丛": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": "2026-11-09T16:24:27.710117Z",
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "NCPSSD·学海": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": "2026-11-09T16:24:27.710117Z",
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "NCPSSD·宏观经济研究": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": "2026-11-09T16:24:27.710117Z",
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "NCPSSD·开放时代": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": "2026-11-09T16:24:27.710117Z",
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "NCPSSD·当代经济科学": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": "2026-11-09T16:24:27.710117Z",
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "NCPSSD·探索与争鸣": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": "2026-11-09T16:24:27.710117Z",
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "NCPSSD·改革": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": "2026-11-09T16:24:27.710117Z",
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "NCPSSD·数量经济技术经济研究": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": "2026-11-09T16:24:27.710117Z",
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "NCPSSD·社会发展研究": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": "2026-11-09T16:24:27.710117Z",
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "NCPSSD·社会学研究": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": null,
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "NCPSSD·社会建设": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": "2026-11-09T16:24:27.710117Z",
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "NCPSSD·管理世界": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": "2026-11-09T16:24:27.710117Z",
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "NCPSSD·经济学动态": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": "2026-11-09T16:24:27.710117Z",
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "NCPSSD·经济学（季刊）": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": "2026-11-09T16:24:27.710117Z",
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "NCPSSD·经济理论与经济管理": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": "2026-11-09T16:24:27.710117Z",
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "NCPSSD·经济研究": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": "2026-11-09T16:24:27.710117Z",
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "NCPSSD·经济社会体制比较": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": "2026-11-09T16:24:27.710117Z",
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "NCPSSD·经济科学": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": "2026-11-09T16:24:27.710117Z",
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "NCPSSD·经济评论": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": "2026-11-09T16:24:27.710117Z",
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "NCPSSD·西北人口": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": "2026-11-09T16:24:27.710117Z",
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "NCPSSD·财经研究": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": "2026-11-09T16:24:27.710117Z",
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "NCPSSD·财贸经济": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": "2026-11-09T16:24:27.710117Z",
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "NCPSSD·金融研究": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": "2026-11-09T16:24:27.710117Z",
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "NCPSSD·青年研究": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": "2026-11-09T16:24:27.710117Z",
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "官网｜人口研究": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": "2026-11-16T15:50:24.793352Z",
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "官网｜社会": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": "2026-08-02T08:18:27.714006Z",
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     },
     "官网｜社会学评论": {
       "consecutive_failures": 0,
       "last_error": "",
       "last_failure_at": "2026-09-14T12:51:05.242759Z",
-      "last_success_at": "2026-12-07T19:39:45.584386Z"
+      "last_success_at": "2026-12-15T01:50:25.928468Z"
     }
   },
   "version": 1
